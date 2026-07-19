@@ -10,7 +10,7 @@ venv/
 
 # Node.js
 node_modules/
-npm_cache/
+you-are-a-senior-frontend-engineer/work/
 
 # Logs
 *.log
